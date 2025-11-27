@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Shop</title>
+  <!-- font awesom cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <!-- custom css file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- header section start -->
+  <header class="header">
+    <a href="#" class="logo">
+      <img src="./images/coffee-logo-1-removebg-preview.png" alt="">
+    </a>
+    <nav class="navbar">
+      <a href="#home">home</a>
+      <a href="#about">about</a>
+      <a href="#menu">menu</a>
+      <a href="#products">product</a>
+      <a href="#review">review</a>
+      <a href="#contact">contact</a>
+      <a href="#blogs">blogs</a>
+    </nav>
+    <div class="icons">
+      <div class="fas fa-search" id="search-btn"></div>
+      <div class="fas fa-shopping-cart" id="cart-btn"></div>
+      <div class="fas fa-bars" id="menu-btn"></div>
+    </div>
+    <label class="switch">
+  <input type="checkbox" id="toggleCheckbox">
+  <span class="slider round"></span>
+</label>
+    <div class="search-form">
+      <input type="search" id="search-box" placeholder="search here ...">
+      <label for="search-box" class="fas fa-search" onclick="searchValue()"></label>
+    </div>
+
+    <div class="cart-items-container">
+      <div class="cart-item">
+        <span class="fas fa-times">
+        </span>
+        <img src="images/coffee-1341259_1280.jpg" alt="" width="100px">
+        <!-- omg here -->
+        <div class="content">
+          <h3>cart item 01</h3>
+          <div class="price">$15.99/-</div>
+        </div>
+      </div>
+      <div class="cart-item">
+        <span class="fas fa-times">
+        </span>
+        <img src="images/coffee-8066888_1280.jpg" alt="" width="100px">
+        <!-- omg here -->
+        <div class="content">
+          <h3>cart item 01</h3>
+          <div class="price">$15.99/-</div>
+        </div>
+      </div>
+      <div class="cart-item">
+        <span class="fas fa-times">
+        </span>
+        <img src="images/bk-cf-21.jpg" alt="" width="100px">
+        <!-- omg here -->
+        <div class="content">
+          <h3>cart item 01</h3>
+          <div class="price">$15.99/-</div>
+        </div>
+      </div>
+      <div class="cart-item">
+        <span class="fas fa-times">
+        </span>
+        <img src="images/green-bean.jpeg" alt="" width="100px">
+        <!-- omg here -->
+        <div class="content">
+          <h3>cart item 01</h3>
+          <div class="price">$15.99/-</div>
+        </div>
+      </div>
+      <a href="#" class="btn">Checkout Now</a>
+    </div>
+  </header>
+
+  <!-- header section end -->
+  <!-- __________-Home section start ____________ -->
+ 
+
+  <section class="home" id="home">
+    <div class="content">
+      <h3>Fresh coffee in the morning</h3>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nobis id consequuntur maiores eaque consectetur
+        recusandae nisi nemo quod a quibusdam, voluptatibus, quaerat assumenda distinctio laborum? Exercitationem non
+        neque excepturi autem!</p>
+      <a href="#" class="btn">Get yours now</a>
+    </div>
+  </section>
+ <!-- __________-Home section end____________ -->
+  <!-- -----------------------------------------slideshow container start -->
+
+  <div class="slideshow-container" id="slideshow-container">
+
+    <div class="mySlides fade">
+      <img class="poster-img " src="images/heat-coffee" style="width: 100%;">
+      <!-- <div class="text">Caption Text</div> -->
+    </div>
+
+    <div class="mySlides fade">
+      <img class="poster-img" src="images/bk-cf7 (1).jpg" style="width: 100%;">
+      <!-- <div class="text">Caption Two</div> -->
+    </div>
+
+    <div class="mySlides fade">
+      <img class="poster-img" src="images/bk-cf-20.jpg" style="width: 100%;">
+      <!-- <div class="text">Caption Three</div> -->
+    </div>
+
+  </div>
+  <br>
+  <div style="text-align:center">
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+<div id="hero-image"><img src="images/header-bg.jpg" alt="" width="100%" height="800px"></div>
+  <!-- slideshow container end -->
+
+  <!-- about section start -->
+  <section class="about" id="about">
+    <h1 class="heading">
+      <span>about </span>us
+    </h1>
+    <div class="row">
+      <div class="image">
+        <img src="images/bk11.jpeg" alt="" width="50%">
+      </div>
+      <div class="content">
+        <h3>what makes our coffee special</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam, tenetur illum facilis excepturi fuga quaerat
+          repellat ex aperiam dicta debitis quas, sit aliquid reiciendis dignissimos nobis sunt non laudantium. Enim.
+        </p>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptas necessitatibus iusto, minima vel
+          recusandae asperiores eligendi. Esse ratione nemo explicabo ullam molestiae nulla iste officia modi, magni
+          corporis sequi nihil.</p>
+        <a href="#" class="btn">learn more</a>
+      </div>
+    </div>
+  </section>
+  <!-- about section end -->
+  <!-- ----------menu section start------------------ -->
+  <section class="menu" id="menu">
+    <h1 class="heading">our <span>menu</span></h1>
+    <div class="box-container">
+      <div class="carousel-container">
+        <div class="carousel-track">
+
+          <!-- CARD 1 -->
+          <div class="card" onclick="showCards(); window.location.href='blank.html'">
+            <div class="card-image">
+              <img src="images/bk-cf-14.jpe">
+            </div>
+            <div class="card-text">
+              <p class="card-meal-type">Hot Coffees</p>
+              <h2 class="card-title">Midnight Roast</h2>
+              <p class="card-body">Bold dark-roast coffee with rich crema and smooth finish.</p>
+            </div>
+            <div class="card-price">$56</div>
+          </div>
+
+          <!-- CARD 2 -->
+          <div class="card">
+            <div class="card-image">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg54rxwjk6F9iP6Cghz8LpJ9R7BRcsRxTSOXeVwmZXHDcsiNxDTVAoFDP8yh0fOfykJjI&usqp=CAU">
+            </div>
+            <div class="card-text">
+              <p class="card-meal-type">Premium Signature Items</p>
+              <h2 class="card-title">Velvet Caramel Latte</h2>
+              <p class="card-body">Silky espresso blend topped with warm caramel foam.</p>
+
+            </div>
+            <div class="card-price">$39</div>
+          </div>
+
+          <!-- CARD 3 -->
+          <div class="card">
+            <div class="card-image">
+              <img
+                src="https://weaverscoffee.com/cdn/shop/articles/Almond_Milk_Vanilla_Cold_Brew_Coffee_Latte_in_glass_jar_on_a_gray_stone_background_1000x.jpg?v=1696986589">
+            </div>
+            <div class="card-text">
+              <p class="card-meal-type">Cold Coffees</p>
+              <h2 class="card-title">Iced Vanilla Breeze</h2>
+              <p class="card-body">Chilled espresso with creamy vanilla and light sweetness.</p>
+            </div>
+            <div class="card-price">$69</div>
+          </div>
+
+          <!-- CARD 4 -->
+          <div class="card">
+            <div class="card-image">
+              <img src="https://the-good-plate.com/wp-content/uploads/2019/10/hot-chocolate-1781077_1280.jpg">
+            </div>
+            <div class="card-text">
+              <p class="card-meal-type">Desserts / Bakery</p>
+              <h2 class="card-title">Mocha Velvet Cake</h2>
+              <p class="card-body">Soft chocolate sponge infused with espresso and cocoa cream.</p>
+            </div>
+            <div class="card-price">$104</div>
+          </div>
+          <!-- CARD 5 -->
+          <div class="card">
+            <div class="card-image">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnNwR4xyLMjyDkn-fsTeGk0CHqH83v6B9ybg&s">
+            </div>
+            <div class="card-text">
+              <p class="card-meal-type">Coffee Snack Pairings</p>
+              <h2 class="card-title">Honey Almond Biscotti</h2>
+              <p class="card-body">Crispy almond biscotti crafted to pair perfectly with hot brews.</p>
+
+            </div>
+            <div class="card-price">$104</div>
+          </div>
+
+          <!-- DUPLICATE CARDS FOR INFINITE LOOP -->
+          <!-- Repeat the same 4 cards again -->
+
+          <div class="card">
+            <div class="card-image">
+              <img src="images/bk-cf-14.jpeg">
+            </div>
+            <div class="card-text">
+              <p class="card-meal-type">Hot Coffees</p>
+              <h2 class="card-title">Midnight Roast</h2>
+              <p class="card-body">Bold dark-roast coffee with rich crema and smooth finish.</p>
+            </div>
+            <div class="card-price">$56</div>
+          </div>
+
+          <div class="card">
+            <div class="card-image">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg54rxwjk6F9iP6Cghz8LpJ9R7BRcsRxTSOXeVwmZXHDcsiNxDTVAoFDP8yh0fOfykJjI&usqp=CAU">
+            </div>
+            <div class="card-text">
+              <p class="card-meal-type">Premium Signature Items</p>
+              <h2 class="card-title">Velvet Caramel Latte</h2>
+              <p class="card-body">Silky espresso blend topped with warm caramel foam.</p>
+            </div>
+            <div class="card-price">$39</div>
+          </div>
+
+          <div class="card">
+            <div class="card-image">
+              <img
+                src="https://weaverscoffee.com/cdn/shop/articles/Almond_Milk_Vanilla_Cold_Brew_Coffee_Latte_in_glass_jar_on_a_gray_stone_background_1000x.jpg?v=1696986589">
+            </div>
+            <div class="card-text">
+              <p class="card-meal-type">Cold Coffees</p>
+              <h2 class="card-title">Iced Vanilla Breeze</h2>
+              <p class="card-body">Chilled espresso with creamy vanilla and light sweetness.</p>
+            </div>
+            <div class="card-price">$69</div>
+          </div>
+
+          <div class="card">
+            <div class="card-image">
+              <img src="https://the-good-plate.com/wp-content/uploads/2019/10/hot-chocolate-1781077_1280.jpg">
+            </div>
+            <div class="card-text">
+              <p class="card-meal-type">Desserts / Bakery</p>
+              <h2 class="card-title">Mocha Velvet Cake</h2>
+              <p class="card-body">Soft chocolate sponge infused with espresso and cocoa cream.</p>
+            </div>
+            <div class="card-price">$104</div>
+          </div>
+
+          <!-- CARD 5 -->
+          <div class="card">
+            <div class="card-image">
+              <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnNwR4xyLMjyDkn-fsTeGk0CHqH83v6B9ybg&s">
+            </div>
+            <div class="card-text">
+              <p class="card-meal-type">Coffee Snack Pairings</p>
+              <h2 class="card-title">Honey Almond Biscotti</h2>
+              <p class="card-body">Crispy almond biscotti crafted to pair perfectly with hot brews.</p>
+
+            </div>
+            <div class="card-price">$104</div>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+
+  </section>
+  <!-- ----------menu section end------------------ -->
+
+  <!-- -----------------product section start--------------------- -->
+  <section class="products" id="products">
+    <h1 class="heading"> Our <span>products</span></h1>
+    <div class="box-container">
+      <div class="box">
+        <div class="icons">
+          <a href="#" class="fas fa-shopping-cart icons-box"></a>
+          <a href="#" class="fas fa-heart icons-box" ></a>
+          <a href="#" class="fas fa-eye icons-box"></a>
+        </div>
+        <div class="image">
+          <img src="images/brown packet.png" alt="">
+        </div>
+        <div class="content">
+          <h3>fresh coffee</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <div class="price">$15.99 <span>$20.99</span></div>
+        </div>
+      </div>
+      <div class="box">
+        <div class="icons">
+          <a href="#" class="fas fa-shopping-cart icons-box"></a>
+          <a href="#" class="fas fa-heart icons-box"></a>
+          <a href="#" class="fas fa-eye icons-box"></a>
+        </div>
+        <div class="image">
+          <img src="images/green-packet.png" alt="">
+        </div>
+        <div class="content">
+          <h3>fresh coffee</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <div class="price">$15.99 <span>$20.99</span></div>
+        </div>
+      </div>
+      <div class="box">
+        <div class="icons">
+          <a href="#" class="fas fa-shopping-cart icons-box"></a>
+          <a href="#" class="fas fa-heart icons-box"></a>
+          <a href="#" class="fas fa-eye icons-box"></a>
+        </div>
+        <div class="image">
+          <img src="images/white-packet.png" alt="">
+        </div>
+        <div class="content">
+          <h3>fresh coffee</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <div class="price">$15.99 <span>$20.99</span></div>
+        </div>
+      </div>
+      <div class="box">
+        <div class="icons">
+          <a href="#" class="fas fa-shopping-cart icons-box"></a>
+          <a href="#" class="fas fa-heart icons-box"></a>
+          <a href="#" class="fas fa-eye icons-box"></a>
+        </div>
+        <div class="image">
+          <img src="images/black-packet.png" alt="">
+        </div>
+        <div class="content">
+          <h3>fresh coffee</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <div class="price">$15.99 <span>$20.99</span></div>
+        </div>
+      </div>
+      <div class="box">
+        <div class="icons">
+          <a href="#" class="fas fa-shopping-cart icons-box"></a>
+          <a href="#" class="fas fa-heart icons-box"></a>
+          <a href="#" class="fas fa-eye icons-box"></a>
+        </div>
+        <div class="image">
+          <img src="images/caramel.png" alt="">
+        </div>
+        <div class="content">
+          <h3>fresh coffee</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <div class="price">$15.99 <span>$20.99</span></div>
+        </div>
+      </div>
+      <div class="box">
+        <div class="icons">
+          <a href="#" class="fas fa-shopping-cart icons-box"></a>
+          <a href="#" class="fas fa-heart icons-box"></a>
+          <a href="#" class="fas fa-eye icons-box"></a>
+        </div>
+        <div class="image">
+          <img src="images/vanilla.png" alt="">
+        </div>
+        <div class="content">
+          <h3>fresh coffee</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <div class="price">$15.99 <span>$20.99</span></div>
+        </div>
+      </div>
+      <div class="box">
+        <div class="icons">
+          <a href="#" class="fas fa-shopping-cart icons-box"></a>
+          <a href="#" class="fas fa-heart icons-box"></a>
+          <a href="#" class="fas fa-eye icons-box"></a>
+        </div>
+        <div class="image">
+          <img src="images/crave2-removebg-preview.png" alt="">
+        </div>
+        <div class="content">
+          <h3>fresh coffee</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <div class="price">$15.99 <span>$20.99</span></div>
+        </div>
+      </div>
+      <div class="box">
+        <div class="icons">
+          <a href="#" class="fas fa-shopping-cart icons-box"></a>
+          <a href="#" class="fas fa-heart icons-box"></a>
+          <a href="#" class="fas fa-eye icons-box"></a>
+        </div>
+        <div class="image">
+          <img src="images/crave-removebg-preview.png" alt="">
+        </div>
+        <div class="content">
+          <h3>fresh coffee</h3>
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star-half-alt"></i>
+          </div>
+          <div class="price">$15.99 <span>$20.99</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- -----------------product section end--------------------- -->
+
+
+  <!-- ---------------------review section start------------------ -->
+  <section class="review" id="review">
+
+    <h1 class="heading">
+      customer's <span>review</span>
+    </h1>
+    <div class="box-container">
+      <div class="box">
+        <img src="images/white - qoute.png" alt="" class="quote" width="150">
+        <p id="review-para" class="review-para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Error animi necessitatibus unde
+          tempora molestias
+          laboriosam nostrum consequatur, at deserunt amet asperiores blanditiis aperiam sunt, distinctio aliquid
+          voluptate, esse nesciunt expedita.</p>
+        <img src="images/b-dp.jpg" alt="" class="user" width="300">
+        <h3>john doe</h3>
+        <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star-half-alt"></i>
+        </div>
+      </div>
+      <div class="box">
+        <img src="images/white - qoute.png" alt="" class="quote" width="150">
+        <p id="review-para" class="review-para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Error animi necessitatibus unde
+          tempora molestias
+          laboriosam nostrum consequatur, at deserunt amet asperiores blanditiis aperiam sunt, distinctio aliquid
+          voluptate, esse nesciunt expedita.</p>
+        <img src="images/g-dp1.webp" alt="" class="user" width="300">
+        <h3>john doe</h3>
+        <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star-half-alt"></i>
+        </div>
+      </div>
+      <div class="box">
+        <img src="images/white - qoute.png" alt="" class="quote" width="150">
+        <p id="review-para" class="review-para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Error animi necessitatibus unde
+          tempora molestias
+          laboriosam nostrum consequatur, at deserunt amet asperiores blanditiis aperiam sunt, distinctio aliquid
+          voluptate, esse nesciunt expedita.</p>
+        <img src="images/girl-dp-2.jpg" alt="" class="user" width="300">
+        <h3>john doe</h3>
+        <div class="stars">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star-half-alt"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- <section class="review">
+    <article class="review__container">
+  <div class="review-card mobile" tabindex="0"></div>
+  <div class="review-card mobile" tabindex="0"></div>
+  <div class="review-card mobile" tabindex="0"></div>
+  <div class="review-card mobile" tabindex="0"></div>
+  <div class="review-card mobile" tabindex="0"></div>
+  <div class="review-card mobile" tabindex="0"></div>
+  <div class="review-card mobile" tabindex="0"></div>
+</article>
+
+  </section> -->
+
+  <!-- ---------------------review section end----------------- -->
+
+  <!-- ----------------contact section start---------------- -->
+  <section class="contact" id="contact">
+    <h1 class="heading"><span>contact</span> us </h1>
+    <div class="row">
+      <iframe class="map"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14474.413220974251!2d67.00305588715823!3d24.911509500000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33f7d0ba889ed%3A0x669355dfa9de4c0d!2sCafe%20Abbas!5e0!3m2!1sen!2s!4v1764198143686!5m2!1sen!2s"
+        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+      <form action="">
+        <h3>get in touch</h3>
+        <div class="inputbox">
+          <span class="fas fa-user"></span>
+          <input type="text" placeholder="name">
+        </div>
+        <div class="inputbox">
+          <span class="fas fa-envelope"></span>
+          <input type="email" placeholder="name">
+        </div>
+        <div class="inputbox">
+          <span class="fas fa-phone"></span>
+          <input type="number" placeholder="name">
+        </div>
+        <input type="submit" value="contact now" class="btn">
+      </form>
+    </div>
+  </section>
+  <!-- ----------------contact section end--------------- -->
+
+
+  <!-- -----------------blog section start --------------- -->
+  <section class="blogs" id="blogs">
+    <h1 class="heading">our <span>blogs</span></h1>
+    <div class="box-container">
+      <div class="box">
+        <div class="image">
+          <img src="images/coffee-777612_1280.jpg" alt="">
+        </div>
+        <div class="content">
+          <a href="#" class="title">tasty and refreshing coffee</a>
+          <span>by admin / 21st nov, 2023</span>
+          <p class="review-para">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Distinctio expedita animi impedit asperiores,
+            vero.</p>
+          <a href="#" class="btn">read more</a>
+        </div>
+      </div>
+      <div class="box">
+        <div class="image">
+          <img src="images/cup-666474_1280.jpg" alt="">
+        </div>
+        <div class="content">
+          <a href="#" class="title">tasty and refreshing coffee</a>
+          <span>by admin / 21st nov, 2023</span>
+          <p class="review-para">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Distinctio expedita animi impedit asperiores,
+            vero.</p>
+          <a href="#" class="btn">read more</a>
+        </div>
+      </div>
+      <div class="box">
+        <div class="image">
+          <img src="images/pablo-merchan-montes-_Tw4vCs9C-8-unsplash.jpg" alt="">
+        </div>
+        <div class="content">
+          <a href="#" class="title">tasty and refreshing coffee</a>
+          <span>by admin / 21st nov, 2023</span>
+          <p class="review-para">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Distinctio expedita animi impedit asperiores,
+            vero.</p>
+          <a href="#" class="btn">read more</a>
+        </div>
+      </div>
+      <div class="box">
+        <div class="image">
+          <img src="images/guy-basabose-FzdEbrA3Qj0-unsplash.jpg" alt="">
+        </div>
+        <div class="content">
+          <a href="#" class="title">tasty and refreshing coffee</a>
+          <span>by admin / 21st nov, 2023</span>
+          <p class="review-para">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Distinctio expedita animi impedit asperiores,
+            vero.</p>
+          <a href="#" class="btn">read more</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- -----------------blog section end --------------- -->
+  <!-- ---------------------footer section----------------- -->
+  <section class="footer" id="footer">
+    <div class="share">
+      <a href="#" class="fa-brands fa-facebook-f"></a>
+      <a href="#" class="fa-brands fa-twitter"></a>
+      <a href="#" class="fa-brands fa-instagram"></a>
+      <a href="#" class="fa-brands fa-linkedin"></a>
+      <a href="#" class="fa-brands fa-pinterest"></a>
+    </div>
+
+    <div class="links">
+      <a href="#">home</a>
+      <a href="#">about</a>
+      <a href="#">menu</a>
+      <a href="#">products</a>
+      <a href="#">review</a>
+      <a href="#">contact</a>
+      <a href="#">blogs</a>
+    </div>
+    <div class="credit">created by <span>Unsha Sattar </span> || all right reserved</div>
+  </section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
