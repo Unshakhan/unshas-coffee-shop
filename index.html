@@ -14,6 +14,7 @@
 <body>
   <!-- header section start -->
   <header class="header">
+   <i class="fa-solid fa-arrow-left" id="leftArrow" onclick="backToNormal()"></i>
     <a href="#" class="logo">
       <img src="./images/coffee-logo-1-removebg-preview.png" alt="">
     </a>
@@ -151,6 +152,8 @@
   </section>
   <!-- about section end -->
   <!-- ----------menu section start------------------ -->
+  <div>  <div class="blogs" id="blogs321"></div></div>
+ 
   <section class="menu" id="menu">
     <h1 class="heading">our <span>menu</span></h1>
     <div class="box-container">
@@ -158,8 +161,8 @@
         <div class="carousel-track">
 
           <!-- CARD 1 -->
-          <div class="card" onclick="showCards(); window.location.href='blank.html'">
-            <div class="card-image">
+          <div class="card">
+            <div class="card-image" onclick="showCards()">
               <img src="images/bk-cf-14.jpe">
             </div>
             <div class="card-text">
