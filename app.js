@@ -62,6 +62,14 @@ function showSlides() {
 checkbox.addEventListener('change', () => {
   if (checkbox.checked) {
        document.body.style.backgroundColor = "#ebe2e2ff";
+       var body=document.getElementById("body")
+       body.style.backgroundImage="url('images/unique-removebg-preview.png')";
+       body.style.backgroundRepeat = "no-repeat"
+       body.style.backgroundSize="600px"
+     body.style.backgroundPosition = "right 0px bottom 1100px";
+    //  var contact = document.getElementById("row")
+    //   document.documentElement.style.setProperty('--u', 'rgba(243, 237, 237, 0.02)')
+    //  contact.style.backgroundColor ="var(--u)"
     document.body.style.color = "black";
      document.documentElement.style.setProperty('--bg', 'white');
     document.documentElement.style.setProperty('--main-color', '#5c421fff'); // optional
@@ -69,6 +77,8 @@ checkbox.addEventListener('change', () => {
     document.documentElement.style.setProperty('--border', '0.1rem solid rgba(0,0,0,.3)');
     document.documentElement.style.setProperty('--preview-bg', '#ac7434ff')
     document.documentElement.style.setProperty('--light', 'black')
+   
+
   // ----------------------change icon on hover 
     var box =document.getElementsByClassName('icons-box')
     
@@ -391,4 +401,61 @@ leftArrow = document.getElementById("leftArrow")
 leftArrow.style.display ="none"
 var slideShow = document.getElementById("slideshow-container")
 slideShow.style.display ="block"
+}
+index = 1
+// function increement(){
+// index++
+// console.log(index);
+// return
+
+// }
+// -----------------decreement function
+function decreement(){
+    index--;
+    console.log(index);
+
+    document.querySelectorAll(".qty").forEach(q => {
+        let title = q.innerText.split(" ").slice(1).join(" ");
+        q.innerText = index + " " + title;
+    });
+}
+// -----------------increement function
+
+function increement(){
+    index++;
+    console.log(index);
+
+    document.querySelectorAll(".qty").forEach(q => {
+        let title = q.innerText.split(" ").slice(1).join(" ");
+        q.innerText = index + " " + title;
+    });
+}
+ var count = 1;
+function shoppingImg(el) {
+    // el is the <a> element clicked
+    // get the parent box
+    var box = el.closest('.box');
+    // find the image inside this box
+    var img = box.querySelector('.image img');
+    // console.log(img.src);
+    var title = box.querySelector('.content h3').innerText;
+    var sideCart =document.getElementById("sideCart")
+    sideCart.innerHTML +=` <div class="cart-item">
+        <span class="fas fa-times" onclick="remove(this)">
+        </span>
+        <span><i class="fa-solid fa-plus" onclick ="increement()"></i>
+        <i class="fa-solid fa-minus" onclick ="decreement()"></i></span>
+        <img src="${img.src}" alt="" width="100px">
+        <!-- omg here -->
+        <div class="content">
+          <h3>cart item ${count}</h3>
+          <p class="qty"> ${index} ${title}</p>
+          <div class="price">$15.99/-</div>
+        </div>
+      </div>`;
+         count++;
+}
+function remove(e){
+console.log(event.target.parentNode.remove());
+
 }

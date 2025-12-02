@@ -747,7 +747,7 @@ margin: .3rem;
 .contact .row{
   display: flex;
   align-items: center;
-  background: var(--black);
+  /* background: var(--black); */
   flex-wrap: wrap;
   gap: 1rem;
 }

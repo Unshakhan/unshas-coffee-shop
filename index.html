@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body id="body">
   <!-- header section start -->
   <header class="header">
    <i class="fa-solid fa-arrow-left" id="leftArrow" onclick="backToNormal()"></i>
@@ -40,13 +40,12 @@
       <input type="search" id="search-box" placeholder="search here ...">
       <label for="search-box" class="fas fa-search" onclick="searchValue()"></label>
     </div>
-
-    <div class="cart-items-container">
-      <div class="cart-item">
+<!-- --------------------side cart -->
+    <div class="cart-items-container" id="sideCart">
+      <!-- <div class="cart-item">
         <span class="fas fa-times">
         </span>
         <img src="images/coffee-1341259_1280.jpg" alt="" width="100px">
-        <!-- omg here -->
         <div class="content">
           <h3>cart item 01</h3>
           <div class="price">$15.99/-</div>
@@ -56,7 +55,6 @@
         <span class="fas fa-times">
         </span>
         <img src="images/coffee-8066888_1280.jpg" alt="" width="100px">
-        <!-- omg here -->
         <div class="content">
           <h3>cart item 01</h3>
           <div class="price">$15.99/-</div>
@@ -66,7 +64,6 @@
         <span class="fas fa-times">
         </span>
         <img src="images/bk-cf-21.jpg" alt="" width="100px">
-        <!-- omg here -->
         <div class="content">
           <h3>cart item 01</h3>
           <div class="price">$15.99/-</div>
@@ -76,12 +73,11 @@
         <span class="fas fa-times">
         </span>
         <img src="images/green-bean.jpeg" alt="" width="100px">
-        <!-- omg here -->
         <div class="content">
           <h3>cart item 01</h3>
           <div class="price">$15.99/-</div>
         </div>
-      </div>
+      </div> -->
       <a href="#" class="btn">Checkout Now</a>
     </div>
   </header>
@@ -105,17 +101,17 @@
   <div class="slideshow-container" id="slideshow-container">
 
     <div class="mySlides fade">
-      <img class="poster-img " src="images/heat-coffee" style="width: 100%;">
+      <img class="poster-img img-fluid" src="images/heat-coffee" style="width: 100%;"  loading="lazy">
       <!-- <div class="text">Caption Text</div> -->
     </div>
 
     <div class="mySlides fade">
-      <img class="poster-img" src="images/bk-cf7 (1).jpg" style="width: 100%;">
+      <img class="poster-img img-fluid" src="images/bk-cf7 (1).jpg" style="width: 100%;"  loading="lazy">
       <!-- <div class="text">Caption Two</div> -->
     </div>
 
     <div class="mySlides fade">
-      <img class="poster-img" src="images/bk-cf-20.jpg" style="width: 100%;">
+      <img class="poster-img img-fluid" src="images/bk-cf-20.jpg" style="width: 100%;"  loading="lazy">
       <!-- <div class="text">Caption Three</div> -->
     </div>
 
@@ -309,7 +305,7 @@
     <div class="box-container">
       <div class="box">
         <div class="icons">
-          <a href="#" class="fas fa-shopping-cart icons-box"></a>
+          <a href="#" class="fas fa-shopping-cart icons-box" onclick="shoppingImg(this)"></a>
           <a href="#" class="fas fa-heart icons-box" ></a>
           <a href="#" class="fas fa-eye icons-box"></a>
         </div>
@@ -317,7 +313,7 @@
           <img src="images/brown packet.png" alt="">
         </div>
         <div class="content">
-          <h3>fresh coffee</h3>
+          <h3>Brown Beans</h3>
           <div class="stars">
             <i class="fas fa-star"></i>
             <i class="fas fa-star"></i>
@@ -325,12 +321,12 @@
             <i class="fas fa-star"></i>
             <i class="fas fa-star-half-alt"></i>
           </div>
-          <div class="price">$15.99 <span>$20.99</span></div>
+          <div class="price">$<span>20.99</span></div>
         </div>
       </div>
       <div class="box">
         <div class="icons">
-          <a href="#" class="fas fa-shopping-cart icons-box"></a>
+          <a href="#" class="fas fa-shopping-cart icons-box" onclick="shoppingImg(this)"></a>
           <a href="#" class="fas fa-heart icons-box"></a>
           <a href="#" class="fas fa-eye icons-box"></a>
         </div>
@@ -338,7 +334,7 @@
           <img src="images/green-packet.png" alt="">
         </div>
         <div class="content">
-          <h3>fresh coffee</h3>
+          <h3>green Beans</h3>
           <div class="stars">
             <i class="fas fa-star"></i>
             <i class="fas fa-star"></i>
@@ -346,12 +342,12 @@
             <i class="fas fa-star"></i>
             <i class="fas fa-star-half-alt"></i>
           </div>
-          <div class="price">$15.99 <span>$20.99</span></div>
+          <div class="price">$<span>20.99</span></div>
         </div>
       </div>
       <div class="box">
         <div class="icons">
-          <a href="#" class="fas fa-shopping-cart icons-box"></a>
+          <a href="#" class="fas fa-shopping-cart icons-box"onclick="shoppingImg(this)"></a>
           <a href="#" class="fas fa-heart icons-box"></a>
           <a href="#" class="fas fa-eye icons-box"></a>
         </div>
@@ -359,7 +355,7 @@
           <img src="images/white-packet.png" alt="">
         </div>
         <div class="content">
-          <h3>fresh coffee</h3>
+          <h3>white Beans</h3>
           <div class="stars">
             <i class="fas fa-star"></i>
             <i class="fas fa-star"></i>
@@ -367,12 +363,12 @@
             <i class="fas fa-star"></i>
             <i class="fas fa-star-half-alt"></i>
           </div>
-          <div class="price">$15.99 <span>$20.99</span></div>
+           <div class="price">$<span>20.99</span></div>
         </div>
       </div>
       <div class="box">
         <div class="icons">
-          <a href="#" class="fas fa-shopping-cart icons-box"></a>
+          <a href="#" class="fas fa-shopping-cart icons-box"onclick="shoppingImg(this)"></a>
           <a href="#" class="fas fa-heart icons-box"></a>
           <a href="#" class="fas fa-eye icons-box"></a>
         </div>
@@ -380,7 +376,7 @@
           <img src="images/black-packet.png" alt="">
         </div>
         <div class="content">
-          <h3>fresh coffee</h3>
+          <h3>Black Beans</h3>
           <div class="stars">
             <i class="fas fa-star"></i>
             <i class="fas fa-star"></i>
@@ -388,12 +384,12 @@
             <i class="fas fa-star"></i>
             <i class="fas fa-star-half-alt"></i>
           </div>
-          <div class="price">$15.99 <span>$20.99</span></div>
+         <div class="price">$<span>20.99</span></div>
         </div>
       </div>
       <div class="box">
         <div class="icons">
-          <a href="#" class="fas fa-shopping-cart icons-box"></a>
+          <a href="#" class="fas fa-shopping-cart icons-box"onclick="shoppingImg(this)"></a>
           <a href="#" class="fas fa-heart icons-box"></a>
           <a href="#" class="fas fa-eye icons-box"></a>
         </div>
@@ -401,7 +397,7 @@
           <img src="images/caramel.png" alt="">
         </div>
         <div class="content">
-          <h3>fresh coffee</h3>
+          <h3>Caramel Syrup</h3>
           <div class="stars">
             <i class="fas fa-star"></i>
             <i class="fas fa-star"></i>
@@ -409,12 +405,12 @@
             <i class="fas fa-star"></i>
             <i class="fas fa-star-half-alt"></i>
           </div>
-          <div class="price">$15.99 <span>$20.99</span></div>
+           <div class="price">$<span>20.99</span></div>
         </div>
       </div>
       <div class="box">
         <div class="icons">
-          <a href="#" class="fas fa-shopping-cart icons-box"></a>
+          <a href="#" class="fas fa-shopping-cart icons-box" onclick="shoppingImg(this)"></a>
           <a href="#" class="fas fa-heart icons-box"></a>
           <a href="#" class="fas fa-eye icons-box"></a>
         </div>
@@ -422,7 +418,7 @@
           <img src="images/vanilla.png" alt="">
         </div>
         <div class="content">
-          <h3>fresh coffee</h3>
+          <h3>Vanilla Syrup</h3>
           <div class="stars">
             <i class="fas fa-star"></i>
             <i class="fas fa-star"></i>
@@ -430,12 +426,12 @@
             <i class="fas fa-star"></i>
             <i class="fas fa-star-half-alt"></i>
           </div>
-          <div class="price">$15.99 <span>$20.99</span></div>
+           <div class="price">$<span>20.99</span></div>
         </div>
       </div>
       <div class="box">
         <div class="icons">
-          <a href="#" class="fas fa-shopping-cart icons-box"></a>
+          <a href="#" class="fas fa-shopping-cart icons-box" onclick="shoppingImg(this)"></a>
           <a href="#" class="fas fa-heart icons-box"></a>
           <a href="#" class="fas fa-eye icons-box"></a>
         </div>
@@ -443,7 +439,7 @@
           <img src="images/crave2-removebg-preview.png" alt="">
         </div>
         <div class="content">
-          <h3>fresh coffee</h3>
+          <h3>Coffee syrup</h3>
           <div class="stars">
             <i class="fas fa-star"></i>
             <i class="fas fa-star"></i>
@@ -451,12 +447,12 @@
             <i class="fas fa-star"></i>
             <i class="fas fa-star-half-alt"></i>
           </div>
-          <div class="price">$15.99 <span>$20.99</span></div>
+         <div class="price">$<span>20.99</span></div>
         </div>
       </div>
       <div class="box">
         <div class="icons">
-          <a href="#" class="fas fa-shopping-cart icons-box"></a>
+          <a href="#" class="fas fa-shopping-cart icons-box" onclick="shoppingImg(this)"></a>
           <a href="#" class="fas fa-heart icons-box"></a>
           <a href="#" class="fas fa-eye icons-box"></a>
         </div>
@@ -464,7 +460,7 @@
           <img src="images/crave-removebg-preview.png" alt="">
         </div>
         <div class="content">
-          <h3>fresh coffee</h3>
+          <h3>Crave</h3>
           <div class="stars">
             <i class="fas fa-star"></i>
             <i class="fas fa-star"></i>
@@ -472,7 +468,7 @@
             <i class="fas fa-star"></i>
             <i class="fas fa-star-half-alt"></i>
           </div>
-          <div class="price">$15.99 <span>$20.99</span></div>
+           <div class="price"><span>$20.99</span></div>
         </div>
       </div>
     </div>
@@ -558,7 +554,7 @@
   <!-- ----------------contact section start---------------- -->
   <section class="contact" id="contact">
     <h1 class="heading"><span>contact</span> us </h1>
-    <div class="row">
+    <div class="row" id="row">
       <iframe class="map"
         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14474.413220974251!2d67.00305588715823!3d24.911509500000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33f7d0ba889ed%3A0x669355dfa9de4c0d!2sCafe%20Abbas!5e0!3m2!1sen!2s!4v1764198143686!5m2!1sen!2s"
         width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
